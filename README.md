@@ -6,8 +6,8 @@
 | :------------------ | :--------------------------------------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------- |
 | **Food Base**       | Synchronize your MacroFactor food log with Obsidian notes/bases, recursively manage ingredients, and query foods.                        | ✅ Food Base Template UI commands (`Food Base`, `Sync Macrofactor`) |
 | **Food Base Diets** | Manage your diets' foods, macronutrient, and micronutrient targets with a weight coach.                                                  | ✅ Food Base Template UI commands (`Food Base Diets`)               |
-| **Food Base Bank**  | Manage your food as an asset, your food cost, and your food storage locations.                                                           | **✅ Starter Kit**                                                  |
-| **Food Base Route** | Generate food-asset restock-routes optimized to save you energy, time, money, or any other customized cost value when you shop for food. | **✅ Starter Kit**                                                  |
+| **Food Base Bank**  | Manage your food as an asset, your food cost, and your food storage locations.                                                           | Starter Kit                                                        |
+| **Food Base Route** | Generate food-asset restock-routes optimized to save you energy, time, money, or any other customized cost value when you shop for food. | Starter Kit                                                        |
 
 _Food Base doesn't require AI yet structures all the information your AI assistant needs for even more food workflows!_
 
@@ -34,8 +34,8 @@ _Food Base doesn't require AI yet structures all the information your AI assista
 >   - `_template.base` food query saves you time creating food queries.
 >   - `.base` views contain 56-nutrient formulas with custom serving quantity scaling.
 >   - `properties.md` frontmatter autofill-configuration file for property-value autocompletion in every `.md` and `.base` file.
-
-![Dropdown with Obisidian Template Options](/preview/food-base-templater-commands.png)
+>
+> ![Dropdown with Obisidian Template Options](/preview/food-base-templater-commands.png)
 
 ## Table of Contents
 
@@ -79,6 +79,8 @@ _Food Base doesn't require AI yet structures all the information your AI assista
 
 ### **[[1 - Food Database.base]]** — Your food knowledge base.
 
+![Spreadsheet with Obsidian Base Views and Food Macronutrients, Micronutrients, and Minerals](/preview/food-database-preview.png)
+
 | View                       | What It Is Used For                                                                                                                                            |
 | :------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Latest Foods**           | Browse current foods (`version_status: latest`).                                                                                                               |
@@ -90,6 +92,8 @@ _Food Base doesn't require AI yet structures all the information your AI assista
 | **Archived Foods**         | View archived foods with superseded macro variants (`previous`) and older foods no longer present in your latest MacroFactor CSV export (`unlogged`).          |
 
 #### How do you resolve foods with the same name, but different macronutrients?
+
+![](/preview/food-database-sndm-resolution-preview.png)
 
 | Property                     | Type     | Effect on Next Sync                                                                                                                                         |
 | :--------------------------- | :------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------- |
