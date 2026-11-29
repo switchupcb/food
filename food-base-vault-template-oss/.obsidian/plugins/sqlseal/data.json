@@ -1,0 +1,12 @@
+{
+  "enableViewer": true,
+  "enableEditing": true,
+  "enableJSONViewer": true,
+  "enableJSONLViewer": true,
+  "enableSQLViewer": true,
+  "enableDynamicUpdates": true,
+  "enableSyntaxHighlighting": true,
+  "disableTagAutoDetection": false,
+  "defaultView": "grid",
+  "gridItemsPerPage": 50
+}

@@ -1,0 +1,318 @@
+/* ============================================================================
+   .obsidian/snippets/food-base-modals.css
+   Unified Desktop & Mobile Styling for Food Base Modals (Comfort Sizing)
+   ============================================================================ */
+
+.modal.fb-modal-shell {
+  width: min(94vw, 720px);
+  max-width: 720px;
+}
+
+.fb-modal-root,
+.fb-modal-root * {
+  box-sizing: border-box;
+}
+
+.fb-modal-root {
+  width: 100%;
+  overflow-x: hidden;
+  font-size: 14px;
+}
+
+.fb-modal-title {
+  margin: 0 0 8px 0;
+  font-size: 1.5em;
+  font-weight: 700;
+}
+
+.fb-modal-subtitle {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 16px;
+  line-height: 1.45;
+}
+
+/* Tabs */
+.fb-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--background-modifier-border);
+}
+
+.fb-tab {
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  height: auto;
+}
+
+.fb-tab:hover {
+  background: var(--background-modifier-hover);
+}
+
+.fb-tab.active {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border-color: var(--interactive-accent);
+}
+
+/* Grids & Cards */
+.fb-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 16px;
+}
+
+.fb-grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.fb-grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.fb-food-row {
+  display: grid;
+  grid-template-columns: minmax(0, 2.2fr) minmax(84px, 0.9fr) auto;
+  gap: 10px;
+  align-items: end;
+  margin-bottom: 10px;
+}
+
+.fb-card {
+  border: 1px solid var(--background-modifier-border);
+  border-radius: 8px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background: var(--background-secondary-alt);
+}
+
+/* Fields, Checkboxes & Inputs */
+.fb-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+}
+
+.fb-field.full {
+  grid-column: 1 / -1;
+}
+
+.fb-field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.fb-field input,
+.fb-field select {
+  width: 100%;
+  min-width: 0;
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-primary);
+  color: var(--text-normal);
+  font-size: 14px;
+  min-height: 36px;
+}
+
+.fb-field input:focus,
+.fb-field select:focus {
+  border-color: var(--interactive-accent);
+  outline: none;
+}
+
+.fb-modal-root input[type="file"] {
+  display: block;
+  margin: 6px 0 6px;
+  font-size: 13px;
+}
+
+.fb-checks {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 22px;
+  margin: 14px 0 18px;
+  font-size: 14px;
+}
+
+.fb-checks label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.fb-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* Section Headers, Chips & Live Counters */
+.fb-section-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 16px 0 10px;
+}
+
+.fb-section-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-normal);
+  margin: 16px 0 8px;
+}
+
+.fb-section-bar .fb-section-title {
+  margin: 0;
+}
+
+.fb-live-badge {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--interactive-accent);
+  margin-bottom: 10px;
+}
+
+.fb-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.fb-chip {
+  padding: 4px 10px;
+  border-radius: 12px;
+  background: var(--background-secondary);
+  border: 1px solid var(--background-modifier-border);
+  font-size: 13px;
+  cursor: pointer;
+}
+
+/* Buttons & Footer */
+.fb-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 12px;
+  border-top: 1px solid var(--background-modifier-border);
+}
+
+.fb-btn {
+  padding: 7px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  border: 1px solid var(--background-modifier-border);
+  box-shadow: none;
+  height: auto;
+  white-space: nowrap;
+}
+
+.fb-btn:hover {
+  background: var(--background-modifier-hover);
+}
+
+.fb-btn-primary {
+  background: var(--interactive-accent);
+  color: var(--text-on-accent);
+  border-color: var(--interactive-accent);
+  padding: 8px 16px;
+  font-size: 14px;
+}
+
+.fb-btn-icon {
+  padding: 7px 11px;
+  min-width: 36px;
+  min-height: 36px;
+  justify-content: center;
+}
+
+/* Hub Launcher Cards */
+.fb-hub-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.fb-hub-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: flex-start;
+  gap: 5px;
+  width: 100%;
+  min-width: 0;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid var(--background-modifier-border);
+  background: var(--background-secondary-alt);
+  cursor: pointer;
+  text-align: left;
+  white-space: normal;
+  word-break: break-word;
+  transition: border-color 120ms ease, background 120ms ease;
+}
+
+.fb-hub-card:hover,
+.fb-hub-card:focus {
+  border-color: var(--interactive-accent);
+  background: var(--background-modifier-hover);
+  outline: none;
+}
+
+.fb-hub-card-title {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-normal);
+  line-height: 1.3;
+}
+
+.fb-hub-card-desc {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+@media (max-width: 600px) {
+  .fb-grid-2,
+  .fb-grid-3,
+  .fb-grid-4,
+  .fb-hub-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .fb-food-row {
+    grid-template-columns: minmax(0, 1fr) 88px auto;
+  }
+}

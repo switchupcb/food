@@ -1,0 +1,36 @@
+filters:
+  and:
+    - file.inFolder("2 - food-base-diets-coach/objectives")
+    - note.type == "diet-objective"
+properties:
+  note.status:
+    displayName: Status
+  note.objective_type:
+    displayName: Objective
+  note.linked_diet:
+    displayName: Target Diet
+  note.starting_trend_weight_lb:
+    displayName: Start Trend (lb)
+  note.current_trend_weight_lb:
+    displayName: Current Trend (lb)
+  note.objective_weight_lb:
+    displayName: Target Weight (lb)
+  note.objective_rate_pct_wk:
+    displayName: Target Pace (%/wk)
+  note.checkin_day:
+    displayName: Check-In Day
+views:
+  - type: table
+    name: Objectives
+    order:
+      - file.name
+      - status
+      - objective_type
+      - linked_diet
+      - starting_trend_weight_lb
+      - current_trend_weight_lb
+      - objective_weight_lb
+      - objective_rate_pct_wk
+      - checkin_day
+    summaries:
+      file.name: Count

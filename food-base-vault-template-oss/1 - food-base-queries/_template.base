@@ -1,0 +1,264 @@
+formulas:
+  effective_qty: |
+    if(note.custom_qty && number(note.custom_qty) > 0, number(note.custom_qty), if(note.serving_size == "g" || note.serving_size == "ml", 100, if(note.serving_qty, number(note.serving_qty), 1)))
+  display_serving: |
+    formula.effective_qty.toString() + " " + if(note.serving_size, note.serving_size.toString(), "")
+  kcal: if(note.calories_kcal, (number(note.calories_kcal) * formula.effective_qty).round(0), 0)
+  protein: if(note.protein_g, (number(note.protein_g) * formula.effective_qty).round(1), 0)
+  carbs: if(note.carbs_g, (number(note.carbs_g) * formula.effective_qty).round(1), 0)
+  fat: if(note.fat_g, (number(note.fat_g) * formula.effective_qty).round(1), 0)
+  fiber: if(note.fiber_g, (number(note.fiber_g) * formula.effective_qty).round(1), 0)
+  sugars: if(note.sugars_g, (number(note.sugars_g) * formula.effective_qty).round(1), 0)
+  added_sugars: if(note.added_sugars_g, (number(note.added_sugars_g) * formula.effective_qty).round(1), 0)
+  sugar_alcohols: if(note.sugar_alcohols_g, (number(note.sugar_alcohols_g) * formula.effective_qty).round(1), 0)
+  starch: if(note.starch_g, (number(note.starch_g) * formula.effective_qty).round(1), 0)
+  sat_fat: if(note.saturated_fat_g, (number(note.saturated_fat_g) * formula.effective_qty).round(1), 0)
+  trans_fat: if(note.trans_fat_g, (number(note.trans_fat_g) * formula.effective_qty).round(1), 0)
+  mono_fat: if(note.monounsaturated_fat_g, (number(note.monounsaturated_fat_g) * formula.effective_qty).round(1), 0)
+  poly_fat: if(note.polyunsaturated_fat_g, (number(note.polyunsaturated_fat_g) * formula.effective_qty).round(1), 0)
+  omega_3: if(note.omega_3_g, (number(note.omega_3_g) * formula.effective_qty).round(2), 0)
+  omega_3_ala: if(note.omega_3_ala_g, (number(note.omega_3_ala_g) * formula.effective_qty).round(2), 0)
+  omega_3_dha: if(note.omega_3_dha_g, (number(note.omega_3_dha_g) * formula.effective_qty).round(2), 0)
+  omega_3_epa: if(note.omega_3_epa_g, (number(note.omega_3_epa_g) * formula.effective_qty).round(2), 0)
+  omega_6: if(note.omega_6_g, (number(note.omega_6_g) * formula.effective_qty).round(2), 0)
+  cholesterol: if(note.cholesterol_mg, (number(note.cholesterol_mg) * formula.effective_qty).round(0), 0)
+  sodium: if(note.sodium_mg, (number(note.sodium_mg) * formula.effective_qty).round(0), 0)
+  potassium: if(note.potassium_mg, (number(note.potassium_mg) * formula.effective_qty).round(0), 0)
+  calcium: if(note.calcium_mg, (number(note.calcium_mg) * formula.effective_qty).round(0), 0)
+  iron: if(note.iron_mg, (number(note.iron_mg) * formula.effective_qty).round(1), 0)
+  magnesium: if(note.magnesium_mg, (number(note.magnesium_mg) * formula.effective_qty).round(0), 0)
+  phosphorus: if(note.phosphorus_mg, (number(note.phosphorus_mg) * formula.effective_qty).round(0), 0)
+  zinc: if(note.zinc_mg, (number(note.zinc_mg) * formula.effective_qty).round(1), 0)
+  copper: if(note.copper_mg, (number(note.copper_mg) * formula.effective_qty).round(2), 0)
+  manganese: if(note.manganese_mg, (number(note.manganese_mg) * formula.effective_qty).round(2), 0)
+  selenium: if(note.selenium_mcg, (number(note.selenium_mcg) * formula.effective_qty).round(1), 0)
+  vit_a: if(note.vitamin_a_mcg, (number(note.vitamin_a_mcg) * formula.effective_qty).round(0), 0)
+  vit_c: if(note.vitamin_c_mg, (number(note.vitamin_c_mg) * formula.effective_qty).round(1), 0)
+  vit_d: if(note.vitamin_d_mcg, (number(note.vitamin_d_mcg) * formula.effective_qty).round(1), 0)
+  vit_e: if(note.vitamin_e_mg, (number(note.vitamin_e_mg) * formula.effective_qty).round(1), 0)
+  vit_k: if(note.vitamin_k_mcg, (number(note.vitamin_k_mcg) * formula.effective_qty).round(1), 0)
+  b1_thiamine: if(note.b1_thiamine_mg, (number(note.b1_thiamine_mg) * formula.effective_qty).round(2), 0)
+  b2_riboflavin: if(note.b2_riboflavin_mg, (number(note.b2_riboflavin_mg) * formula.effective_qty).round(2), 0)
+  b3_niacin: if(note.b3_niacin_mg, (number(note.b3_niacin_mg) * formula.effective_qty).round(1), 0)
+  b5_pantothenic: if(note.b5_pantothenic_acid_mg, (number(note.b5_pantothenic_acid_mg) * formula.effective_qty).round(2), 0)
+  b6_pyridoxine: if(note.b6_pyridoxine_mg, (number(note.b6_pyridoxine_mg) * formula.effective_qty).round(2), 0)
+  b9_folate: if(note.b9_folate_mcg, (number(note.b9_folate_mcg) * formula.effective_qty).round(0), 0)
+  b12_cobalamin: if(note.b12_cobalamin_mcg, (number(note.b12_cobalamin_mcg) * formula.effective_qty).round(2), 0)
+  choline: if(note.choline_mg, (number(note.choline_mg) * formula.effective_qty).round(0), 0)
+  cysteine: if(note.cysteine_g, (number(note.cysteine_g) * formula.effective_qty).round(2), 0)
+  histidine: if(note.histidine_g, (number(note.histidine_g) * formula.effective_qty).round(2), 0)
+  isoleucine: if(note.isoleucine_g, (number(note.isoleucine_g) * formula.effective_qty).round(2), 0)
+  leucine: if(note.leucine_g, (number(note.leucine_g) * formula.effective_qty).round(2), 0)
+  lysine: if(note.lysine_g, (number(note.lysine_g) * formula.effective_qty).round(2), 0)
+  methionine: if(note.methionine_g, (number(note.methionine_g) * formula.effective_qty).round(2), 0)
+  phenylalanine: if(note.phenylalanine_g, (number(note.phenylalanine_g) * formula.effective_qty).round(2), 0)
+  threonine: if(note.threonine_g, (number(note.threonine_g) * formula.effective_qty).round(2), 0)
+  tryptophan: if(note.tryptophan_g, (number(note.tryptophan_g) * formula.effective_qty).round(2), 0)
+  tyrosine: if(note.tyrosine_g, (number(note.tyrosine_g) * formula.effective_qty).round(2), 0)
+  valine: if(note.valine_g, (number(note.valine_g) * formula.effective_qty).round(2), 0)
+  water: if(note.water_g, (number(note.water_g) * formula.effective_qty).round(0), 0)
+  caffeine: if(note.caffeine_mg, (number(note.caffeine_mg) * formula.effective_qty).round(0), 0)
+  alcohol: if(note.alcohol_g, (number(note.alcohol_g) * formula.effective_qty).round(1), 0)
+properties:
+  file.name:
+    displayName: Name
+  note.brand:
+    displayName: Brand
+  note.status:
+    displayName: Status
+  note.ban_status:
+    displayName: Ban Status
+  note.algorithmic_alternatives:
+    displayName: Algorithmic Alternatives
+  note.alternatives:
+    displayName: Alternatives
+  note.custom_qty:
+    displayName: Custom Qty
+  formula.display_serving:
+    displayName: Serving
+  formula.kcal:
+    displayName: Calories
+  formula.protein:
+    displayName: Protein (g)
+  formula.carbs:
+    displayName: Carbs (g)
+  formula.fat:
+    displayName: Fat (g)
+  formula.fiber:
+    displayName: Fiber (g)
+  formula.sugars:
+    displayName: Sugars (g)
+  formula.added_sugars:
+    displayName: Added Sugars (g)
+  formula.sugar_alcohols:
+    displayName: Sugar Alcohols (g)
+  formula.starch:
+    displayName: Starch (g)
+  formula.sat_fat:
+    displayName: Sat Fat (g)
+  formula.trans_fat:
+    displayName: Trans Fat (g)
+  formula.mono_fat:
+    displayName: Mono Fat (g)
+  formula.poly_fat:
+    displayName: Poly Fat (g)
+  formula.omega_3:
+    displayName: Omega-3 (g)
+  formula.omega_3_ala:
+    displayName: Omega-3 ALA (g)
+  formula.omega_3_dha:
+    displayName: Omega-3 DHA (g)
+  formula.omega_3_epa:
+    displayName: Omega-3 EPA (g)
+  formula.omega_6:
+    displayName: Omega-6 (g)
+  formula.cholesterol:
+    displayName: Cholesterol (mg)
+  formula.sodium:
+    displayName: Sodium (mg)
+  formula.potassium:
+    displayName: Potassium (mg)
+  formula.calcium:
+    displayName: Calcium (mg)
+  formula.iron:
+    displayName: Iron (mg)
+  formula.magnesium:
+    displayName: Magnesium (mg)
+  formula.phosphorus:
+    displayName: Phosphorus (mg)
+  formula.zinc:
+    displayName: Zinc (mg)
+  formula.copper:
+    displayName: Copper (mg)
+  formula.manganese:
+    displayName: Manganese (mg)
+  formula.selenium:
+    displayName: Selenium (mcg)
+  formula.vit_a:
+    displayName: Vit A (mcg)
+  formula.vit_c:
+    displayName: Vit C (mg)
+  formula.vit_d:
+    displayName: Vit D (mcg)
+  formula.vit_e:
+    displayName: Vit E (mg)
+  formula.vit_k:
+    displayName: Vit K (mcg)
+  formula.b1_thiamine:
+    displayName: B1 Thiamine (mg)
+  formula.b2_riboflavin:
+    displayName: B2 Riboflavin (mg)
+  formula.b3_niacin:
+    displayName: B3 Niacin (mg)
+  formula.b5_pantothenic:
+    displayName: B5 Pantothenic (mg)
+  formula.b6_pyridoxine:
+    displayName: B6 Pyridoxine (mg)
+  formula.b9_folate:
+    displayName: B9 Folate (mcg)
+  formula.b12_cobalamin:
+    displayName: B12 Cobalamin (mcg)
+  formula.choline:
+    displayName: Choline (mg)
+  formula.cysteine:
+    displayName: Cysteine (g)
+  formula.histidine:
+    displayName: Histidine (g)
+  formula.isoleucine:
+    displayName: Isoleucine (g)
+  formula.leucine:
+    displayName: Leucine (g)
+  formula.lysine:
+    displayName: Lysine (g)
+  formula.methionine:
+    displayName: Methionine (g)
+  formula.phenylalanine:
+    displayName: Phenylalanine (g)
+  formula.threonine:
+    displayName: Threonine (g)
+  formula.tryptophan:
+    displayName: Tryptophan (g)
+  formula.tyrosine:
+    displayName: Tyrosine (g)
+  formula.valine:
+    displayName: Valine (g)
+  formula.water:
+    displayName: Water (g)
+  formula.caffeine:
+    displayName: Caffeine (mg)
+  formula.alcohol:
+    displayName: Alcohol (g)
+views:
+  - type: table
+    name: Query Results
+    filters:
+      and:
+        - type == "food"
+        - file.inFolder("1 - food-base")
+        - version_status == "latest"
+        - ban_status != "banned"
+    order:
+      - file.name
+      - brand
+      - status
+      - ban_status
+      - custom_qty
+      - formula.display_serving
+      - formula.kcal
+      - formula.protein
+      - formula.carbs
+      - formula.fat
+      - formula.fiber
+      - formula.sugars
+      - formula.added_sugars
+      - formula.sugar_alcohols
+      - formula.starch
+      - formula.sat_fat
+      - formula.trans_fat
+      - formula.mono_fat
+      - formula.poly_fat
+      - formula.omega_3
+      - formula.omega_3_ala
+      - formula.omega_3_dha
+      - formula.omega_3_epa
+      - formula.omega_6
+      - formula.cholesterol
+      - formula.sodium
+      - formula.potassium
+      - formula.calcium
+      - formula.iron
+      - formula.magnesium
+      - formula.phosphorus
+      - formula.zinc
+      - formula.copper
+      - formula.manganese
+      - formula.selenium
+      - formula.vit_a
+      - formula.vit_c
+      - formula.vit_d
+      - formula.vit_e
+      - formula.vit_k
+      - formula.b1_thiamine
+      - formula.b2_riboflavin
+      - formula.b3_niacin
+      - formula.b5_pantothenic
+      - formula.b6_pyridoxine
+      - formula.b9_folate
+      - formula.b12_cobalamin
+      - formula.choline
+      - formula.cysteine
+      - formula.histidine
+      - formula.isoleucine
+      - formula.leucine
+      - formula.lysine
+      - formula.methionine
+      - formula.phenylalanine
+      - formula.threonine
+      - formula.tryptophan
+      - formula.tyrosine
+      - formula.valine
+      - formula.water
+      - formula.caffeine
+      - formula.alcohol
+      - algorithmic_alternatives
+      - alternatives
